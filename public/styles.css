@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    padding: 2rem;
+    font-family: sans-serif;
+    background-color: black;
+    color: white;
+    min-height: 100vh;
+}
+
+h1 { text-align: center; margin-bottom: 2rem; }
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+input[type="text"], select {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: purple;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:disabled { background-color: gray; cursor: not-allowed; }
+
+.download-bar { max-width: 800px; margin: 0 auto 20px auto; text-align: center; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #222;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #444;
+}
+
+.card img { width: 100%; object-fit: cover; aspect-ratio: 16/9; }
+.card-body { padding: 15px; }
+.done { background-color: green; }
+.error { background-color: red; }
